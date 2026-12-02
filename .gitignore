@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+data/
+.b24/
+.ccgui/
+.qwen/
+.mcp.json
+*.log
